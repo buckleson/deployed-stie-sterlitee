@@ -1,5 +1,5 @@
 :HL["/deployed-stie-sterlitee/_next/static/chunks/1955pxoplbkqk.css","style"]
-:HL["/deployed-stie-sterlitee/_next/static/chunks/0ldwp9ad87pz7.css","style"]
+:HL["/deployed-stie-sterlitee/_next/static/chunks/0wos3czk-_rub.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Bsd8Y7kRboujY41jpObIk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"_4pccp73oiSwwHNqZg3vn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
